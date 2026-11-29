@@ -23,7 +23,6 @@ cc_library_shared {
         "-Werror",
         "-Wno-gnu-pointer-arith",
     ],
-    vendor_available: true,
 
     // b/479773959: Restrict visibility once Soong support is available.
     // For now, use __subpackages__ to unblock development.
